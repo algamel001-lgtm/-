@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cloche (serving dome) on a plate -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#F2C14E"
+        android:pathData="M54,33a3,3 0 1,1 0,6a3,3 0 1,1 0,-6z"/>
+    <path android:fillColor="#F2C14E"
+        android:pathData="M30,66a24,24 0 0,1 48,0z"/>
+    <path android:fillColor="#F2C14E"
+        android:pathData="M26,69h56a2,2 0 0,1 0,4h-56a2,2 0 0,1 0,-4z"/>
+</vector>

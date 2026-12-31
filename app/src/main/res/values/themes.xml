@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Qimma" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#7A1F1F</item>
+        <item name="android:windowBackground">#FFF8F1</item>
+    </style>
+</resources>
